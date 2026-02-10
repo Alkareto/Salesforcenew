@@ -1,0 +1,808 @@
+* {
+    margin: 0;
+    padding: 0;
+} 
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #0c045c;
+    margin: 0px;
+    padding: 0px;
+}
+
+a{
+    text-decoration: none;
+}
+
+ #getstarted {
+    text-align: center;
+}
+
+.header {
+    margin: 50px;
+    padding: 50px;
+    /* width: 400px; */
+}
+
+h1 {
+    font-size: 48px;
+}
+
+.try-btn {
+    text-decoration: none;
+    display: inline-block;
+    padding: 20px 40px;
+    background: #2691ef;
+    color: white;
+    border-radius: 5px;
+    margin: 40px;
+}
+
+.try-btn:hover {
+    background: #1a6bbd;
+}
+
+.bg-image {
+   background-image: url("C:\Users\HP\Desktop\Salesforce Project\tree-bg.webp");
+   background-repeat: no-repeat;
+   background-position: bottom;
+   background-size: contain;
+   height:300px ;
+    width: 100%;
+}
+
+#links {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    /* grid-template-rows: 300px; */
+    margin: 50px 100px;
+    padding: 20px;
+}
+
+.logo, .social-icons, .contact-text, .contact-link {
+    padding: 20px 0;
+}
+
+.logo-img {
+    height: 75px;
+}
+.icon {
+    height: 30px;
+    padding: 5px;
+}
+.icon:hover {
+    cursor: pointer;
+    opacity: 0.7;
+}
+
+.contact-link a {
+    color: black;
+    text-decoration: underline;
+}
+
+.div1 {
+    display: block;
+}
+
+.div2 {
+    display: flex;
+    flex-direction: column;
+    padding: 25px;
+}
+
+.div2-header {
+    font-size: 14px;
+    color: black;
+    padding: 20px 7px;
+}
+
+.div2-link {
+    color: #2691ef;
+    padding: 7px;
+    font-size: 12px;
+}
+
+.div2-link:hover {
+    color: #1a6bbd;
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #0c045c;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.footer-div1 {
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.footer-link, .footer-worldwide {
+    color: white;
+    text-decoration: underline;
+    font-size: 12px;
+    padding: 10px;
+}
+
+.footer-worldwide {
+    font-size: 20px;
+    padding-right: 20px;
+    text-decoration: none;
+}
+
+.footer-div2 {
+    margin: auto;
+    width: 50%;
+    font-size: 12px;
+}
+
+/* nav.css */
+
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+/* Navbar container */
+.navbar {
+  background-color: white;
+  border-bottom: 1px solid #e0e0e0; /* Light gray divider line */
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  /* z-index: 1000; Ensure it stays on top */
+}
+
+.navbar-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px; /* Keeps content centered */
+  margin: 0 auto;
+  padding: 0 20px;
+  height: 70px; /* Fixed height similar to Salesforce */
+}
+
+/* Logo */
+.navbar-logo img {
+  height: 50px;
+}
+
+/* Middle menu links */
+.navbar-menu {
+  display: flex;
+  gap: 30px; /* Space between menu items */
+  list-style: none;
+  font: 500 16px "Salesforce Sans", Arial, sans-serif; /* Salesforce font */
+}
+
+.navbar-menu a {
+  text-decoration: none;
+  color: #00070f; 
+  font-weight: 500;
+  font-size: 17px;
+  padding: 5px 0;
+}
+
+.navbar-menu a:hover {
+  color: #0176d3; 
+  text-decoration: none;
+}
+
+/* Dropdown container */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown menu hidden by default */
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%; /* Below the parent */
+  left: 0;
+  background-color: white;
+  border: 1px solid #e0e0e0;
+  min-width: 160px;
+  z-index: 1000;
+}
+
+/* Dropdown links */
+.dropdown-menu li {
+  list-style: none;
+}
+
+.dropdown-menu a {
+  display: block;
+  padding: 10px 15px;
+  color: #032d60;
+  text-decoration: none;
+}
+
+.dropdown-menu a:hover {
+  background-color: #f4f6f9;
+  color: #0176d3; /* Bright blue on hover */
+}
+
+/* Show dropdown on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+
+/* Right section */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+/* Contact info */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+}
+
+.contact-info a{
+  color: #032d60;
+  text-decoration: underline;
+}
+
+.contact-info a:hover {
+  color: #0176d3; /* Salesforce bright blue */
+}
+
+
+.contact-info .phone {
+  color: #032d60;
+}
+
+/* Icons */
+.icons {
+  display: flex;
+  gap: 15px;
+  font-size: 18px; /* Make icons bigger */
+}
+
+.icons a {
+  color: #032d60;
+  text-decoration: none;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.try-btn {
+  background-color: #2e844a; /* Salesforce green */
+  color: white;
+}
+
+.try-btn:hover {
+  background-color: #1e7046;
+}
+
+
+/* FEATURES GRID STYLES */
+.feature-cards {
+  background: #f9fbfd;
+  padding: 3em 0;
+  scroll-behavior: inherit;
+}
+
+.feature-cards .grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2em;
+  justify-content: center;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+  padding: 2em;
+  width: 230px;
+  height: 250px;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.3s;
+  font-family: 'Arial', sans-serif;
+  
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #032d60;
+  margin-bottom: 1em;
+}
+
+.card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #1e1e1e;
+  margin-bottom: 4em; /* Push the link down */
+}
+
+.card a {
+  font-weight: 600;
+  color: #032d60;
+  text-decoration: underline;
+  position: relative;
+  z-index: 2;
+}
+
+.icon-circle {
+  position: absolute;
+  bottom: 1.5px;
+  right: 1.5px;
+  width: 64px;
+  height: 64px;
+  background-color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* The background cloud colors */
+.card.purple::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, #7d3cec, #5a2db0);
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+}
+
+.card.blue::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, #1e90ff, #0077cc);
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+}
+
+.card.green::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, #00c194, #009b7b);
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+
+}
+
+.card.red::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, red, darkred);
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+}
+
+.card.orange::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, orange, darkorange);
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+}  
+
+.card.color::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 100px;
+  height: 100px;
+  background: radial-gradient(circle at center, #0b5cab, #0a4e8c); 
+  border-radius: 200px 5px 0px 5px;
+  z-index: 0;
+}
+
+.icon img {
+  width: 32px;
+  height: 32px;
+  z-index: 1;
+};
+
+/* Responsive typography */
+@media (max-width: 600px) {
+  .feature-card h3 {
+    font-size: 1.1rem;
+  }
+
+  .feature-card p {
+    font-size: 0.9rem;
+  }
+
+  .icon-circle {
+    width: 50px;
+    height: 50px;
+  }
+
+  .icon-circle img {
+    width: 25px;
+    height: 25px;
+  }
+}
+
+/* =================== */
+/* Pricing CTA Section */
+/* =================== */
+.pricing-section {
+  text-align: center;
+  padding: 4em 2em 2em;
+  background-color: #ffffff;
+}
+
+.pricing-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.btn-outline {
+  display: inline-block;
+  padding: 0.8em 1.8em;
+  font-size: 1rem;
+  color: #032d60;
+  border: 2px solid #0070d2;
+  border-radius: 8px;
+  background-color: transparent;
+  text-decoration: none;
+  margin-bottom: 1.5em;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-outline:hover {
+  background-color: #0070d2;
+  color: white;
+}
+
+.pricing-content h2 {
+  font-size: 1.8rem;
+  color: #032d60;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .pricing-content h2 {
+    font-size: 1.4rem;
+  }
+
+  .btn-outline {
+    width: 100%;
+  }
+}
+
+/* ============================= */
+/* What is Salesforce Section */
+/* ============================= */
+.salesforce-section {
+  background-color: #fff;
+  padding: 4em 2em;
+}
+
+.salesforce-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  gap: 2em;
+}
+
+/* Left Text */
+.salesforce-text {
+  flex: 1;
+  min-width: 280px;
+}
+
+.salesforce-text h2 {
+  font-size: 2rem;
+  color: #032d60;
+  margin-bottom: 1em;
+}
+
+.salesforce-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #222;
+}
+
+.salesforce-text a {
+  color: #0070d2;
+  text-decoration: underline;
+}
+
+.salesforce-video {
+  flex: 1;
+  min-width: 300px;
+  max-width: 500px;
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.salesforce-video iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  border-radius: 20px;
+  min-height: 280px;
+}
+
+/* Play Button Styling */
+.play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  color: white;
+  background-color: rgba(0, 0, 0, 0.4);
+  border-radius: 50%;
+  padding: 20px 25px;
+  transition: background 0.3s;
+}
+
+.play-button:hover {
+  background-color: rgba(0, 0, 0, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .salesforce-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .salesforce-text h2 {
+    font-size: 1.5rem;
+  }
+
+  .salesforce-text p {
+    font-size: 1rem;
+  }
+
+  .play-button {
+    font-size: 40px;
+    padding: 15px 18px;
+  }
+}
+
+/* ========== HERO SECTION ========== */
+.hero {
+  padding: 4em 2em;
+  background: linear-gradient(to right, #ffffff 50%, #cce0ff 100%);
+}
+
+.hero-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: auto;
+  gap: 2em;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.hero-text small {
+  font-size: 0.9rem;
+  font-weight: bold;
+  color: #032d60;
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0.5em 0;
+}
+
+.hero-text h1 .blue {
+  color: #00a1e0;
+}
+
+.hero-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 1.5em;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.hero-video {
+  flex: 1;
+  min-width: 300px;
+  position: relative;
+}
+
+.hero-video iframe {
+  width: 100%;
+  min-height: 300px;
+  border: none;
+  border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .hero-video iframe {
+    min-height: 200px;
+  }
+}
+
+#report {
+    margin-top: 90px;
+    background-color: #0c045c;
+    height: 30px;
+    padding-top: 10px;
+    text-align: center;
+}
+#report a {
+    color: white;
+    text-decoration: underline;
+}
+
+/* crm section styling */
+.crm-buttons {
+  display: flex;
+}
+.crm-btn {
+  text-decoration: none;
+    display: inline-block;
+    padding: 20px 20px;
+    background: #2e844a;
+    color: white;
+    border-radius: 5px;
+    margin: 40px;
+    width: 150px;
+}
+
+#crm {
+    height: 500px;
+    background: url(Agentforce-lg-bg.webp);
+    background-position: top right;
+    background-repeat: no-repeat;
+    display: flex;
+}
+
+.crm-video iframe {
+    border-radius: 30px;
+}
+
+.crm-text {
+    /* background-color: red; */
+    width: 450px;
+    margin: 0 40px;
+    padding: 40px;
+}
+.crm-text h5, h1, p {
+    padding: 10px;
+}
+.crm-text h5 {
+    color: #0c045c;
+}
+.crm-text h1 {
+    font-size: 56px;
+}
+.crm-text p {
+    width: 500px;
+    font-size: larger;
+    color: #444;
+}
+.crm-video {
+    padding-top: 50px;
+    /* background-color: red; */
+}
+.free-crm {
+    color: #2691ef;
+}
+
+/* agentforce section styling */
+#agentforce {
+    text-align: center;
+    padding: 100px;
+   
+}
+.agentforce-text {
+    width: 800px;
+    margin: auto;
+}
+.agentforce-text h1 {
+    font-size: 48px;
+}
+.agentforce-text p {
+    color: #444;
+    font-size: larger;
+}
+.trustees {
+    text-align: left;
+    margin-top: 50px;
+}
+.trustees h4 {
+    margin-bottom: 50px;
+    font-size: 20px;
+}
+.trustee-logos {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* scale section styling */
+#scale {
+    text-align: center;
+    margin: 0 100px;
+    /* background-color: red; */
+}
+.scale-container {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.scale-text {
+    width: 700px;
+    text-align: left;
+    padding: 100px 0;
+    border-left: 1px solid black;
+    padding-left: 20px;
+}
+.scale-h3 {
+    font-size: 20px;
+    padding: 20px 0;
+    color: #2691ef;
+}
+

@@ -1,0 +1,212 @@
+/* === Salesforce Clone Registration Page === */
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #fff;
+}
+
+/* Wrapper Section */
+.registration-clone {
+  padding: 4em 2em;
+}
+
+.registration-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 3em;
+  max-width: 1200px;
+  margin: 0 auto;
+  flex-wrap: wrap;
+}
+
+/* Left Column */
+.register-left {
+  flex: 1;
+  min-width: 300px;
+}
+
+.register-left .logo {
+  width: 120px;
+  margin-bottom: 1em;
+}
+
+.register-left h2 {
+  font-size: 2rem;
+  color: #032d60;
+  margin-bottom: 0.5em;
+}
+
+.register-left h2 span {
+  font-weight: bold;
+}
+
+.register-left p {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 1em;
+}
+
+.benefits {
+  list-style: none;
+  padding: 0;
+  margin: 1.5em 0;
+}
+
+.benefits li {
+  margin-bottom: 0.8em;
+  font-size: 0.95rem;
+}
+
+.contact-info a {
+  color: #0070d2;
+  text-decoration: underline;
+}
+
+/* Right Column */
+.register-right {
+  background-color: #f4f6f9;
+  padding: 2em;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 300px;
+}
+
+.register-right h3 {
+  font-size: 1.2rem;
+  color: #032d60;
+  margin-bottom: 0.5em;
+}
+
+.register-right p {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 1.5em;
+}
+
+.register-right input {
+  width: 100%;
+  padding: 0.8em;
+  margin-bottom: 1em;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.register-right button {
+  background-color: #0070d2;
+  color: white;
+  border: none;
+  padding: 0.8em 1.5em;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 0.5em;
+}
+
+.register-right .step-indicator {
+  text-align: right;
+  font-size: 0.9rem;
+  margin-top: 0.5em;
+  color: #666;
+}
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+  .registration-wrapper {
+    flex-direction: column;
+  }
+
+  .register-left,
+  .register-right {
+    width: 100%;
+  }
+
+  .register-left h2 {
+    font-size: 1.5rem;
+  }
+}
+
+
+/* ======================== */
+/* FOOTER DISCLAIMER STYLES */
+/* ======================== */
+.footer-disclaimer {
+  background-color: #f8f8f8;
+  padding: 2em 2em 1em;
+  font-size: 0.95rem;
+  color: #333;
+}
+
+.disclaimer-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-disclaimer strong {
+  font-weight: bold;
+}
+
+/* ======================== */
+/* MAIN FOOTER NAV STYLES   */
+/* ======================== */
+.main-footer {
+  background-color: #032d60;
+  color: white;
+  font-size: 0.85rem;
+  padding: 2em;
+}
+
+.footer-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1em;
+  max-width: 1200px;
+  margin: 0 auto 1em;
+}
+
+.language-selector {
+  font-size: 0.9rem;
+}
+
+.language-selector .arrow {
+  margin-left: 0.3em;
+  font-size: 0.7rem;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.2em;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  max-width: 1200px;
+  margin: 0 auto;
+  color: #ccc;
+  line-height: 1.4em;
+}
+
+.footer-bottom a {
+  color: #ccc;
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-nav {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .footer-links {
+    flex-direction: column;
+  }
+}
